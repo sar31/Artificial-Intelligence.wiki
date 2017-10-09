@@ -1,6 +1,11 @@
 ## 链接
 
 - [刚刚，吴恩达讲了干货满满的一节全新AI课，全程手写板书](http://mp.weixin.qq.com/s?__biz=MzAxMjAwNDQxNQ==&mid=2652161176&idx=2&sn=8eedede54d09fc9475037f2eaad26b12&chksm=805819c8b72f90def6a34e2739ab15e69bac736930be2b9bb9ee4a69cb205ee9764c531c83bc&mpshare=1&scene=2&srcid=0920Idd4mRuDdAet1CQkCf9s&from=timeline#rd)
+- [Salesforce 用自然语言替换 SQL ！](http://mp.weixin.qq.com/s?__biz=MjM5MzM3NjM4MA==&mid=2654684425&idx=2&sn=f186f254fb99c6a95628dde3d41e7f4e&chksm=bd58141a8a2f9d0c95435096aa7e514ff845bdf1993dee3408c3589483791851719e44dae4de&mpshare=1&scene=2&srcid=0904XWDvme05NozOL4tTSJLV&from=timeline#rd)
+- [干货｜全文检索Solr集成HanLP中文分词](http://mp.weixin.qq.com/s?__biz=MzA4NzE1NzYyMw==&mid=2247493096&idx=2&sn=8b92e3fe33fa23267a6442165e0fefbb&chksm=903f1bf0a74892e602264272373f59e94f97c8336c1e0e166ad64377baea8b6347fb14fed324&mpshare=1&scene=1&srcid=0903LzcWdErHFUTGRVwcnHRb#rd)
+- [一篇文章总结语言处理中的分词问题](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162874&idx=1&sn=40476f2386669fb250e94ea5c2a4b020&chksm=8b493014bc3eb902dcdf20984b3658ebd12124f88263f278a1fecab2ddaab4ae7cf470738b67&mpshare=1&scene=1&srcid=08308MO9oC3Zl7N7HMWYKPiv#rd)
+- [专访ImageNet冠军颜水成团队，如何将比赛成果在企业中落地？](http://mp.weixin.qq.com/s?__biz=MzU2NDA2NTgyNQ==&mid=2247484008&idx=1&sn=fadd4605486b5137ce072c981fb8c170&chksm=fc51e126cb26683090ab17663a0e9c82b0b7b7b5f3d2fe180beb5825ec86ed5db7de2ae32c88&mpshare=1&scene=1&srcid=0830LW8wbkW3z4FsAjPtj9nM#rd)
+- [157页深度报告：人工智能引发的四大场景革命](http://m.pstatp.com/group/6455963706974011918/?iid=13475970826&app=news_article&wxshare_count=1&tt_from=weixin&utm_source=weixin&utm_medium=toutiao_android&utm_campaign=client_share)
 
 
 
