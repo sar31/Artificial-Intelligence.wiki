@@ -6,6 +6,8 @@
 - [一篇文章总结语言处理中的分词问题](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162874&idx=1&sn=40476f2386669fb250e94ea5c2a4b020&chksm=8b493014bc3eb902dcdf20984b3658ebd12124f88263f278a1fecab2ddaab4ae7cf470738b67&mpshare=1&scene=1&srcid=08308MO9oC3Zl7N7HMWYKPiv#rd)
 - [专访ImageNet冠军颜水成团队，如何将比赛成果在企业中落地？](http://mp.weixin.qq.com/s?__biz=MzU2NDA2NTgyNQ==&mid=2247484008&idx=1&sn=fadd4605486b5137ce072c981fb8c170&chksm=fc51e126cb26683090ab17663a0e9c82b0b7b7b5f3d2fe180beb5825ec86ed5db7de2ae32c88&mpshare=1&scene=1&srcid=0830LW8wbkW3z4FsAjPtj9nM#rd)
 - [157页深度报告：人工智能引发的四大场景革命](http://m.pstatp.com/group/6455963706974011918/?iid=13475970826&app=news_article&wxshare_count=1&tt_from=weixin&utm_source=weixin&utm_medium=toutiao_android&utm_campaign=client_share)
+- [千锤万凿出深山：且谈特征工程最佳实践](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162774&idx=1&sn=c45599ba5e46a080bf47516cf12e9bce&chksm=8b493078bc3eb96e22e0b85c29f19018f1f56cfa79e0a68ca4d857323b28e5f342d78c272cb9&mpshare=1&scene=1&srcid=0809cI2tGVGjyUOmpx0XWyCU#rd)
+- [哈工大刘挺教授：自然语言处理的十个发展趋势](http://mp.weixin.qq.com/s?__biz=MzAxMzc2NDAxOQ==&mid=2650363419&idx=1&sn=ef486932d0bd95394272ef4591cb69ae&chksm=839062c7b4e7ebd16de98f64414204063c5ea3395b53bd3d6eb7162c9ab8ccf191f20c34085f&mpshare=1&scene=1&srcid=081171geuGKSZS9dwTslNAlM#rd)
 
 
 
