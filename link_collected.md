@@ -10,6 +10,9 @@
 - [157页深度报告：人工智能引发的四大场景革命](http://m.pstatp.com/group/6455963706974011918/?iid=13475970826&app=news_article&wxshare_count=1&tt_from=weixin&utm_source=weixin&utm_medium=toutiao_android&utm_campaign=client_share)
 - [千锤万凿出深山：且谈特征工程最佳实践](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162774&idx=1&sn=c45599ba5e46a080bf47516cf12e9bce&chksm=8b493078bc3eb96e22e0b85c29f19018f1f56cfa79e0a68ca4d857323b28e5f342d78c272cb9&mpshare=1&scene=1&srcid=0809cI2tGVGjyUOmpx0XWyCU#rd)
 - [哈工大刘挺教授：自然语言处理的十个发展趋势](http://mp.weixin.qq.com/s?__biz=MzAxMzc2NDAxOQ==&mid=2650363419&idx=1&sn=ef486932d0bd95394272ef4591cb69ae&chksm=839062c7b4e7ebd16de98f64414204063c5ea3395b53bd3d6eb7162c9ab8ccf191f20c34085f&mpshare=1&scene=1&srcid=081171geuGKSZS9dwTslNAlM#rd)
+- [七牛大数据平台架构演进之路与使用实战](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162837&idx=1&sn=35a76e8dbfcda2cbde0ac244ddefdcd6&chksm=8b49303bbc3eb92dbdca395ec6bb4ac547aac64f0ab8327414cf4db354ee68f262523cc0ab10&mpshare=1&scene=1&srcid=0825UgB1jvCSD62o5lY73Yjp#rd)
+- [Confluent Platform: Enabling streaming data as the new paradigm for data flow](https://www.confluent.io/product/confluent-platform/)
+
 
 
 
