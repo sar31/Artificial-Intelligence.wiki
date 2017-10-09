@@ -12,6 +12,7 @@
 - [哈工大刘挺教授：自然语言处理的十个发展趋势](http://mp.weixin.qq.com/s?__biz=MzAxMzc2NDAxOQ==&mid=2650363419&idx=1&sn=ef486932d0bd95394272ef4591cb69ae&chksm=839062c7b4e7ebd16de98f64414204063c5ea3395b53bd3d6eb7162c9ab8ccf191f20c34085f&mpshare=1&scene=1&srcid=081171geuGKSZS9dwTslNAlM#rd)
 - [七牛大数据平台架构演进之路与使用实战](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162837&idx=1&sn=35a76e8dbfcda2cbde0ac244ddefdcd6&chksm=8b49303bbc3eb92dbdca395ec6bb4ac547aac64f0ab8327414cf4db354ee68f262523cc0ab10&mpshare=1&scene=1&srcid=0825UgB1jvCSD62o5lY73Yjp#rd)
 - [Confluent Platform: Enabling streaming data as the new paradigm for data flow](https://www.confluent.io/product/confluent-platform/)
+- [分布式机器学习平台大比拼：Spark、PMLS、TensorFlow、MXNet](http://mp.weixin.qq.com/s?__biz=MzA5NzkxMzg1Nw==&mid=2653162826&idx=1&sn=c3faeb97640aff247a6ca8a5ff1bc4f2&chksm=8b493024bc3eb932a773017f326891951ce0d91a7ee18a47def0190b4412245e44a8be71df03&mpshare=1&scene=1&srcid=0821xpuPs81Z5r2tgGxZOKOI#rd)
 
 
 
